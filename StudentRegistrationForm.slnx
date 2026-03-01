@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="frmStudentRegistration/StudentRegistrationApplication.csproj" />
+  <Project Path="StudentRegistrationForm/StudentRegistrationForm.csproj" />
+</Solution>
